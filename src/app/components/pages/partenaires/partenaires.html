@@ -7,9 +7,13 @@
   <section>
     <div class="storytelling-text-content fade-in" animateOnVisible="visible">
       @if (section.logo; as logo) {
-        <img class="partner-logo" [src]="logo" alt="" width="80" height="80" loading="lazy">
+        <h2 class="partner-heading">
+          <img class="partner-logo" [src]="logo" alt="" width="64" height="64" loading="lazy">
+          <span>{{ section.title }}</span>
+        </h2>
+      } @else {
+        <h2>{{ section.title }}</h2>
       }
-      <h2>{{ section.title }}</h2>
       @for (presentation of section.presentations; track presentation.id) {
         <h3>{{ presentation.title }}</h3>
         @for (paragraph of presentation.paragraphs; track $index) {
