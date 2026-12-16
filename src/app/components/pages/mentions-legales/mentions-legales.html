@@ -19,6 +19,9 @@
       <p>Site web : {{ mentions_legales_text.hebergeur.hosting_url }}</p>
       <p>Téléphone publié dans l’annuaire RIPE : {{ mentions_legales_text.hebergeur.hosting_phone }}</p>
 
+      <h2>{{ mentions_legales_text.conception_site.title }}</h2>
+      <p>{{ mentions_legales_text.conception_site.credit_intro }} <a [href]="mentions_legales_text.conception_site.developer_link">{{ mentions_legales_text.conception_site.developer_name }}</a>{{ mentions_legales_text.conception_site.credit_suffix }}</p>
+
       <h2>{{ mentions_legales_text.propriete_intellectuelle.title }}</h2>
       <p>{{ mentions_legales_text.propriete_intellectuelle.paragraph_01 }}</p>
       <p>{{ mentions_legales_text.propriete_intellectuelle.paragraph_02 }}</p>
