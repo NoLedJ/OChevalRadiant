@@ -19,6 +19,13 @@
     "hosting_url": "https://www.hostinger.com",
     "hosting_phone": "+370 645 03378"
   },
+  "conception_site": {
+    "title": "Conception et développement du site internet",
+    "credit_intro": "Le site internet a été conçu et développé par",
+    "developer_name": "NoLedJ Développement",
+    "developer_link": "https://noledj.fr/",
+    "credit_suffix": ", entreprise individuelle basée à Saint-Pierre, à La Réunion."
+  },
   "propriete_intellectuelle": {
     "title": "Propriété intellectuelle",
     "paragraph_01": "L’ensemble du contenu présent sur ce site (textes, images, photographies, logos, éléments graphiques, structure du site) est protégé par le droit d’auteur.",
