@@ -6,6 +6,9 @@
 @for (section of partenaires_text.main_sections; track section.id) {
   <section>
     <div class="storytelling-text-content fade-in" animateOnVisible="visible">
+      @if (section.logo; as logo) {
+        <img class="partner-logo" [src]="logo" alt="" width="80" height="80" loading="lazy">
+      }
       <h2>{{ section.title }}</h2>
       @for (presentation of section.presentations; track presentation.id) {
         <h3>{{ presentation.title }}</h3>
@@ -40,6 +43,9 @@
           </div>
           <fslightbox	[toggler]="toggler_espace"	[sources]="sources_espace" [slide]="slide_espace" />
         }
+      }
+      @if (section.link; as link) {
+        <p><a [href]="link.url">{{ link.label }}</a></p>
       }
     </div>
   </section>

@@ -15,7 +15,17 @@ import { SafeHtmlPipe } from "../../../pipes/safe-html-pipe";
 })
 export class Partenaires {
 
-  partenaires_text = import_partenaires_text_json;
+  partenaires_text: {
+    banner: typeof import_partenaires_text_json.banner;
+    main_sections: {
+      id: number;
+      title: string;
+      presentations: { id: number; title: string; paragraphs: string[] }[];
+      logo?: string;
+      link?: { url: string; label: string };
+    }[];
+    cta_section: typeof import_partenaires_text_json.cta_section;
+  } = import_partenaires_text_json;
 
   bannerTitle: string = this.partenaires_text.banner.title;
   bannerSubtitle: string = this.partenaires_text.banner.subtitle;

@@ -30,6 +30,25 @@
           ]
         }
       ]
+    },
+    {
+      "id": 2,
+      "title": "NoLedJ Développement",
+      "logo": "/images/partenaires/noledj-symbole-bleu.svg",
+      "presentations": [
+        {
+          "id": 1,
+          "title": "Un accompagnement numérique au service de l'association",
+          "paragraphs": [
+            "Basé à Saint-Pierre, à La Réunion, NoLedJ Développement accompagne les entreprises et les associations dans la création et l'amélioration de leurs sites internet, partout en France.",
+            "NoLedJ Développement contribue à la présence numérique d'Ô Cheval Radiant en assurant la conception, le développement et l'évolution de son site internet."
+          ]
+        }
+      ],
+      "link": {
+        "url": "https://noledj.fr/",
+        "label": "Découvrir NoLedJ Développement"
+      }
     }
   ],
   "cta_section" : {
