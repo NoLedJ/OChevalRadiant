@@ -1,6 +1,24 @@
+.partner-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  > span {
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
 .partner-logo {
   display: block;
-  margin-bottom: 0.75rem;
+  flex: none;
+}
+
+@media (max-width: 480px) {
+  .partner-heading {
+    font-size: clamp(1.5rem, 6vw, 1.875rem);
+    line-height: 1.2;
+  }
 }
 
 .photos-container {
